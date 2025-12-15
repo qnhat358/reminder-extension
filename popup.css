@@ -1,0 +1,93 @@
+body {
+  width: 320px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 15px;
+  background: linear-gradient(135deg, #f3e5f5 0%, #e8d5f2 100%);
+  min-height: 100vh;
+  margin: 0;
+  overflow-y: auto;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+body {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+h2, h3 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+input, select, button {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  box-sizing: border-box;
+  border: 2px solid #2c3e50;
+  border-radius: 6px;
+}
+
+button {
+  background-color: #ffc107;
+  color: #2c3e50;
+  border: 2px solid #2c3e50;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #ffb300;
+}
+
+.divider {
+  border-bottom: 1px solid #eee;
+  margin: 15px 0;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  border: 1px solid #e0e0e0;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+}
+
+.item-time {
+  font-size: 0.85em;
+  color: #666;
+}
+
+.item-actions button {
+  width: auto;
+  padding: 4px 8px;
+  font-size: 0.8em;
+  margin: 0 5px 0 0;
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.item-actions button.delete-btn {
+  background-color: #ffcccc;
+  color: #cc0000;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Task Reminders</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>📅 New Reminder</h2>
+    <form id="reminder-form">
+      <input type="text" id="title" placeholder="Task Title (e.g. Order Lunch)" required>
+      <input type="text" id="desc" placeholder="Description (Optional)">
+      
+      <div class="row">
+        <input type="datetime-local" id="datetime" required>
+      </div>
+      
+      <div class="row">
+        <label for="repeat">Repeat:</label>
+        <select id="repeat">
+          <option value="none">None</option>
+          <option value="daily">Daily</option>
+          <option value="weekdays">Monday to Friday</option>
+          <option value="weekly">Weekly</option>
+        </select>
+      </div>
+
+      <button type="submit">Set Reminder</button>
+    </form>
+
+    <div class="divider"></div>
+
+    <h3>Upcoming Tasks</h3>
+    <ul id="reminder-list">
+      <!-- List items will be injected here by JS -->
+    </ul>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
